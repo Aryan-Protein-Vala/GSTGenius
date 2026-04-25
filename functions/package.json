@@ -1,0 +1,19 @@
+{
+  "name": "gstgenius-functions",
+  "description": "Cloud Functions for GSTGenius",
+  "version": "1.0.0",
+  "main": "index.js",
+  "engines": {
+    "node": "20"
+  },
+  "scripts": {
+    "deploy": "firebase deploy --only functions",
+    "serve": "firebase emulators:start --only functions",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "firebase-admin": "^12.6.0",
+    "firebase-functions": "^4.8.2",
+    "nodemailer": "^6.9.9"
+  }
+}

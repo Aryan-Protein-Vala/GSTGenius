@@ -1,0 +1,13 @@
+# Allow all search engines to crawl the site
+User-agent: *
+Allow: /
+
+# Disallow dashboard (requires authentication)
+Disallow: /dashboard/
+Disallow: /api/
+
+# Sitemap location
+Sitemap: https://gstgenius-6f0d0.web.app/sitemap.xml
+
+# Crawl delay (optional, helps prevent server overload)
+Crawl-delay: 1
